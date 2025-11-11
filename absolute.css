@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eedca2;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.ota-absolute {
+  position: relative;
+  height: 150px;
+  background: #f0f8ff;
+  border-radius: 20px;
+}
+
+.absolute-box {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #ff0000;
+  transition: transform 1s;
+}
+
+.absolute-box:hover {
+  transform: translate(-40px, 40px);
+  background: #09ff00;
+}
+
+p{
+  padding: 20px;
+}
